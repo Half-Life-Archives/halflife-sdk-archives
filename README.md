@@ -2,7 +2,7 @@
 
 ## About The Project
 
-This respository contains Half-Life 1 SDK archives officially released by Valve. See [Releases](https://github.com/malortie/halflife-sdk-archives/releases) for downloads.
+This repository contains Half-Life 1 SDK archives officially released by Valve. See [Releases](https://github.com/malortie/halflife-sdk-archives/releases) for downloads.
 
 ## Included
 
